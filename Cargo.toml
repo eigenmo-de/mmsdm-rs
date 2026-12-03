@@ -17,7 +17,7 @@ default-features = false
 features = ["deflate","file"]
 
 [workspace.dependencies.rust_decimal]
-version = "1.35.0"
+version = "1.43.0"
 default-features = false
 features = []
 
@@ -32,7 +32,7 @@ features = ["alloc"]
 default-features = false
 
 [workspace.dependencies.arrow]
-version = "60.0.0"
+version = "60.2.0"
 default-features = false
 
 [workspace.dependencies.csv-core]
@@ -40,6 +40,6 @@ version = "0.1.13"
 default-features = false
 
 [workspace.dependencies.flate2]
-version = "1.1.2"
+version = "1.1.11"
 default-features = false 
 features = ["rust_backend"]
